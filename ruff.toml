@@ -1,0 +1,10 @@
+target-version = "py311"
+line-length = 100
+
+[lint]
+select = ["E", "W", "F", "I", "B", "UP", "N", "ANN"]
+ignore = ["ANN101", "ANN002", "ANN003", "ANN401", "E501"]
+
+[format]
+quote-style = "double"
+skip-magic-trailing-comma = true
